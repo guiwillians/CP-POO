@@ -1,7 +1,7 @@
 package br.com.fiapride.model;
 
 public class veiculos {
-
+    // Alterando de public para private
     private String individuo;
     private String placa;
     private double gasolina;

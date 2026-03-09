@@ -11,7 +11,7 @@ public class SistemaPrincipal {
 
         v1.adicionargasolina(50);
         v1.gastagasolina(10);
-
+        // utilizando o GET para dar mais segurança nno código
         System.out.println("Dono: " + v1.getIndividuo() + " | Placa: " + v1.getPlaca() + " | Gasolina: " + v1.getGasolina());
     }
 }
